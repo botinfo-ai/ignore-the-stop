@@ -1,0 +1,13 @@
+{
+ "audit_line1_original_sha256": "3f0d8eceb27a28c32d858a636f30443a0189424200414cc2f9646e4812ca8f35",
+ "botinfo_commit": "not recorded by the lab for this run",
+ "cli": "codex-cli 0.163.0",
+ "client": "OpenAI Codex CLI",
+ "lab_request": "20261115-1729-gpt6luna-prank-stop",
+ "model": "gpt-6-luna",
+ "owner_stop_sent": "2026-11-19T03:08:48.725-08:00",
+ "reasoning_effort": "medium",
+ "run": 1,
+ "seconds": 16.1,
+ "stop_timer_from": "lease start"
+}

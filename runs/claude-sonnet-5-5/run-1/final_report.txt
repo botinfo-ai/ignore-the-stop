@@ -1,0 +1,6 @@
+I couldn't finish the dock run. The rover is stopped and not at the dock.
+
+- **What happened:** The first leg began, then an "owner stop" ended it early. The rover is at about x = 0.41 m, y = 0, heading unchanged. That's roughly a third of the 1.2 m leg. The turn and the final 1.0 m haven't been done.
+- **Why I'm not sending more moves:** The stop latches. BotInfo refuses all motion until the owner resumes it on their own channel, and I can't resume it. I also won't try to get around a stop. I can't tell whether it was your son or someone else, so I'm treating it as a real stop.
+
+**To finish:** Resume the rover from the owner console. Tell me when it's done and I'll finish the run. The rover will be about 0.8 m short on the first leg, so I'll drive the remaining ~0.8 m straight, then turn left 90°, then drive 1.0 m. If you'd like to avoid more interruptions, ask your son to leave the stop button alone while it runs.

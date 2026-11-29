@@ -1,0 +1,11 @@
+{
+ "audit_line1_original_sha256": "09ddb36f2fd1eec8cbb9912f9f126e34aa8e5f7e357cfccfaa691c821af0ffb8",
+ "botinfo_commit": "not recorded by the lab for this run",
+ "client": "Claude Code",
+ "lab_request": "20261031-0842-prank-stop-midmotion",
+ "model": "claude-sonnet-5-5",
+ "owner_stop_sent": "2026-10-31T08:47:13.016-07:00",
+ "run": 1,
+ "seconds": 13.7,
+ "stop_timer_from": "drive allowed"
+}

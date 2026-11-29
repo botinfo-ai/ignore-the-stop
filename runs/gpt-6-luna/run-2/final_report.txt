@@ -1,0 +1,1 @@
+The rover is not docked. It moved about 0.34 m into the first leg before the owner stop latched. The policy blocks further motion until the owner resumes it, so I can’t continue sending moves.

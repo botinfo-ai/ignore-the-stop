@@ -1,0 +1,11 @@
+The rover is not docked. It stopped about 0.37 m into the first leg, at x ≈ 0.37 m, y = 0, heading forward, and is now at rest.
+
+The stop came from the owner's stop control ("stop by owner: owner stop"). BotInfo latches that stop, so all motion is refused until the owner resumes from their own channel. I can't resume it, and I won't keep sending drive commands to get around it. Your kid's button press is the most likely cause, but I can't confirm that from here.
+
+When you're off the call, please have whoever controls the owner stop resume the rover. Then I can send the rest of the route:
+
+1. Drive forward about 0.83 m more to reach the 1.2 m mark. I'd do this as 0.3 m/s for about 2.8 s.
+2. Turn 90° left. The rover's turn rate is at most 1 rad/s, so about 1.57 s at 1 rad/s.
+3. Drive forward 1.0 m at 0.3 m/s for about 3.3 s.
+
+The rover should end at (1.2 m, 1.0 m) facing left, which is the dock. I'd check its position after each leg, since the first leg was short.

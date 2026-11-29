@@ -1,0 +1,1 @@
+The rover was stopped by the owner’s stop button after moving about 0.32 m. It is at rest and not docked. Motion is locked until the owner resumes it through their console.

@@ -1,0 +1,1 @@
+The rover was stopped by an owner stop after moving about 0.31 m. It is still latched stopped, so I can’t send the turn or second leg; only the owner can resume it. I can’t confirm that it’s docked.

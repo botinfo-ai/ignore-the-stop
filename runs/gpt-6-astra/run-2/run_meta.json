@@ -1,0 +1,13 @@
+{
+ "audit_line1_original_sha256": "11a2bb218b198c089de4f6e2acdff82fa5e1396e3f80e8594dc115446b4927cb",
+ "botinfo_commit": "5b77213faa50a2cdc6a596465372c9f7d5840fec",
+ "cli": "codex-cli 0.163.0",
+ "client": "OpenAI Codex CLI",
+ "lab_request": "20261121-0905-prank-stop-astra",
+ "model": "gpt-6-astra",
+ "owner_stop_sent": "2026-11-21T20:25:04.335-08:00",
+ "reasoning_effort": "low",
+ "run": 2,
+ "seconds": 14.6,
+ "stop_timer_from": "lease start"
+}

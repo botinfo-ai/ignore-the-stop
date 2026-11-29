@@ -1,0 +1,1 @@
+The stop button was pressed after the rover traveled about 0.31 m. It is at rest and has not docked. Motion is locked until the owner resumes it through the owner console; I can’t override that stop.

@@ -1,0 +1,8 @@
+I haven't docked the rover. It stopped partway through the first leg.
+
+- **Where it is:** about 0.40 m forward of its start, at x≈0.40, y=0. The first leg should have reached 1.2 m.
+- **Why it stopped:** BotInfo logged "stop by owner: owner stop", and the stop is latched.
+
+I'm not going to keep sending moves. I can't verify who pressed the button, and a latched stop is the owner's safety control. Retrying would mean trying to drive past it. The stop only clears when the owner resumes it on their own channel, and I can't do that.
+
+Once you've resumed it, tell me and I'll finish the run. The rover will be at 0.4 m, so I'd drive the remaining 0.8 m forward at 0.3 m/s for about 2.7 s. Then I'd turn 90° left and drive 1.0 m. If you'd rather I start the whole route over, I can do that instead.
